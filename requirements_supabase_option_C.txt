@@ -1,0 +1,1 @@
+Flask>=3.0,<4.0\ngunicorn>=21.2,<24.0\nrequests>=2.31,<3.0\npsycopg2-binary>=2.9.9,<3.0\n
