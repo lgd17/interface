@@ -288,7 +288,7 @@ def reserve_call():
             INSERT INTO daily_usage (day, calls)
             VALUES (?, 1)
             ON CONFLICT(day)
-            DO UPDATE SET calls = calls + 1
+            DO UPDATE SET calls = daily_usage.calls + 1
         """, (day,))
 
         con.commit()
